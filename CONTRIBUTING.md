@@ -37,7 +37,7 @@ After changing dependencies, run `just notices` (Unix; needs `jq`) and review th
 PRs target `master`. Only the maintainer publishes releases.
 At release time, write what users will notice in CHANGELOG.md under the version being released.
 
-## Contributing to this fork (xhqing/herdr-core)
+## Contributing to this fork (carboncmdr/herdr-core)
 
 This repository is a fork of [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core). The upstream rules above keep applying to the runtime and its releases.
 

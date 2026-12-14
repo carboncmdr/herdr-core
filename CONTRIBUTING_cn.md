@@ -36,7 +36,7 @@ just docs-check
 
 PR 目标分支是 `master`，只有维护者发布版本。发布时在 CHANGELOG.md 对应版本下写出用户能感知的变化。
 
-## 向本 fork 贡献（xhqing/herdr-core）
+## 向本 fork 贡献（carboncmdr/herdr-core）
 
 本仓库 fork 自 [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core)，上述上游规则继续适用于运行时与发布。
 

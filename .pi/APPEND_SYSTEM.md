@@ -1,6 +1,6 @@
 # herdr-core 团队会话硬约束
 
-本项目是 xhqing 团队 dev-agent（Atlas）名下子项目。本文件只放团队会话必须遵守的硬约束，上游 `AGENTS.md` 的维护规则继续有效，两份文件都不复制对方内容。
+本项目是 carboncmdr 团队 dev-agent（Atlas）名下子项目。本文件只放团队会话必须遵守的硬约束，上游 `AGENTS.md` 的维护规则继续有效，两份文件都不复制对方内容。
 
 ## 会话角色
 

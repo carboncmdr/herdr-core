@@ -81,9 +81,9 @@ user words (what a person notices, not code), with the issue or PR number and
 `thanks @name` for contributors. Leave out internal changes and fixes for bugs
 that never shipped.
 
-## Team handover (xhqing agent team, 2026-12-04)
+## Team handover (carboncmdr agent team, 2026-12-04)
 
-Atlas (dev-agent) maintains `herdr-core` as a subproject of the xhqing agent
+Atlas (dev-agent) maintains `herdr-core` as a subproject of the carboncmdr agent
 team as of 2026-12-04. The upstream rules above stay authoritative for the
 runtime and for releases; this section only records team session ownership.
 
