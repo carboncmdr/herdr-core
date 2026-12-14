@@ -197,8 +197,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contributor setup and checks.
 
 ## License & Attribution
 
-Copyright (c) 2026 xhqing and contributors.
+Copyright (c) 2026 carboncmdr and contributors.
 
 Licensed under [Apache-2.0](LICENSE) (the upstream license, retained in this fork). `hc --licenses` prints the included third-party licenses; after a dependency change, regenerate them with `just notices`.
 
-When reusing this work, keep the upstream copyright notice and this attribution, and cite the source: [xhqing/herdr-core](https://github.com/xhqing/herdr-core). This repository is a fork of [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core); upstream code keeps its original license and authorship.
+When reusing this work, keep the upstream copyright notice and this attribution, and cite the source: [carboncmdr/herdr-core](https://github.com/carboncmdr/herdr-core). This repository is a fork of [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core); upstream code keeps its original license and authorship.

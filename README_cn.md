@@ -136,8 +136,8 @@ just check
 
 ## 版权与署名
 
-Copyright (c) 2026 xhqing and contributors.
+Copyright (c) 2026 carboncmdr and contributors.
 
 本项目按 [Apache-2.0](LICENSE) 授权（上游许可证，在本 fork 中保留）。`hc --licenses` 打印包含的第三方许可证；依赖变更后用 `just notices` 重新生成。
 
-复用本作品时请保留上游版权声明与本署名，并注明来源：[xhqing/herdr-core](https://github.com/xhqing/herdr-core)。本仓库 fork 自 [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core)；上游代码保留其原许可证与署名。
+复用本作品时请保留上游版权声明与本署名，并注明来源：[carboncmdr/herdr-core](https://github.com/carboncmdr/herdr-core)。本仓库 fork 自 [herdrdev/herdr-core](https://github.com/herdrdev/herdr-core)；上游代码保留其原许可证与署名。
