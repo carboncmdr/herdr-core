@@ -89,14 +89,14 @@ runtime and for releases; this section only records team session ownership.
 
 - **Owner**: Atlas (dev-agent). Upstream maintainer Can (`ogulcancelik`) and
   the contribution rules above are unchanged.
-- **Session roles**: the main worktree on the main branch (`master` here) is
-  **subLeader** — it handles this repo only (fast-forward local `master`,
-  create/remove task worktrees, dispatch Workers, merge this repo's PRs,
-  release this repo). Any other branch worktree is a **Worker** — it works
+- **Session roles** (renamed 2026-12-18: projLeader / projWorker; `subLeader` is the old name): the main worktree on the main branch (`master` here) is
+  **projLeader** — it handles this repo only (fast-forward local `master`,
+  create/remove task worktrees, dispatch projWorkers, merge this repo's PRs,
+  release this repo). Any other branch worktree is a **projWorker** — it works
   only in that worktree, reports to the Leader when done, and never touches
   local `master`, worktree creation/removal, PR merging or releases.
 - **Rule index**: team session hard constraints live in
-  `.pi/APPEND_SYSTEM.md` (loaded by subLeader / Worker sessions at startup).
+  `.pi/APPEND_SYSTEM.md` (loaded by projLeader / projWorker sessions at startup).
   Upstream development, testing and release conventions stay in `AGENTS.md`,
   `CONTRIBUTING.md` and `CHANGELOG.md`. These files are repository-local;
   no symlinks to other repos and no cross-repo paths in `settings.json`.

@@ -4,8 +4,8 @@
 
 ## 会话角色
 
-- 主工作区的 main 分支（本仓默认分支是 `master`）= **subLeader**：只管本仓库——local `master` 只做快进同步；从自身 main 建 / 删任务 worktree；派 Worker；按本仓流程合并 PR、发本仓版本、回收 Worker；对上级 Agent 项目与兄弟子项目只读。
-- 其它分支 worktree = **Worker**：只干当前 worktree 里的活；干完向派单 Leader 汇报；不碰 local `master`、不建删 worktree、不合并 PR、不发版、不写当前 worktree 以外的项目。
+- 主工作区的 main 分支（本仓默认分支是 `master`）= **projLeader**（2026-12-18 自 subLeader 更名）：只管本仓库——local `master` 只做快进同步；从自身 main 建 / 删任务 worktree；派 projWorker；按本仓流程合并 PR、发本仓版本、回收 projWorker；对上级 Agent 项目与兄弟子项目只读。
+- 其它分支 worktree = **projWorker**：只干当前 worktree 里的活；干完向派单 Leader 汇报；不碰 local `master`、不建删 worktree、不合并 PR、不发版、不写当前 worktree 以外的项目。
 
 ## 开发与提交纪律
 
