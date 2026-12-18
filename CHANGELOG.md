@@ -1,5 +1,10 @@
 # herdr-core changelog
 
+## [Unreleased]
+
+### Changed
+- **Session roles renamed to the team's four-role scheme** (2026-12-18). Why: the team redefined session roles on 2026-12-18 — `subLeader` became `projLeader`, and `Worker` split into `agentWorker` / `projWorker` by project type; subproject sessions are named `<project>-projLeader` / `<project>-projWorker` instead of after their owner. What changed: the "Session roles" paragraph in `AGENTS.md` and the role line in `.pi/APPEND_SYSTEM.md` now say projLeader (main worktree on `master`) / projWorker (any other branch worktree). Regression check: only role names changed; upstream contribution and release rules are untouched, and no version change is needed for a docs-only edit.
+
 ## [0.1.24] - 2026-12-05
 
 ### New
