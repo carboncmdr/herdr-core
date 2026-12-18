@@ -1,6 +1,6 @@
 # herdr-core changelog
 
-## [Unreleased]
+## [0.1.25] - 2026-12-18
 
 ### Fixed
 - **`serde_json` bumped from 1.0.154 to 1.0.157 so `cargo deny` passes again.** Three RustSec advisories published after the last green lint run (RUSTSEC-2026-0649 / 0650 / 0659) affect `serde_json` < 1.0.156; the `lint` job is a required check, so every PR — including docs-only ones — was blocked. `Cargo.lock` plus the bumped version header in `crates/herdr-core/THIRD-PARTY-NOTICES`; the crate's dependency set and its licence texts are unchanged, so no other notices entry moves. Regression check: no source or manifest change; tests run in CI on all three platforms.
